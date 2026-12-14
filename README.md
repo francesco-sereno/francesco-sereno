@@ -1,8 +1,7 @@
 # Francesco Urbano Sereno
 
 I'm an MSc student in Automation and Control Engineering at Politecnico di Milano.
-I work on motion control and numerical optimization for robotic systems.
-I'm particularly interested in how model choices affect tracking performance on real hardware.
+I am interested in the design and implementation of control algorithms for robotic and mechatronic systems, with a particular focus on numerical optimization, model predictive control and motion control.
 
 ## Selected projects
 
